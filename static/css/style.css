@@ -1,0 +1,17 @@
+body {
+    background: radial-gradient(circle at top, #eef2ff 0%, #f3f4f6 60%);
+}
+
+input[type="email"]:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.check-mark {
+    animation: pop 0.35s ease-out;
+}
+
+@keyframes pop {
+    0%   { transform: scale(0); }
+    80%  { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
